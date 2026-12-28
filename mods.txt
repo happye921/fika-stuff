@@ -3,4 +3,5 @@
 @{ Scope='server'; Provider='forge'; Name='APBS'; Source='https://sp-mod.com/mod/1594/apbs-acids-progressive-bot-system'; Version='3.0.0' },
 @{ Scope='client'; Provider='github'; Name='Fika Core'; Source='project-fika/Fika-Plugin'; Version='3.0.0' },
 @{ Scope='server'; Provider='github'; Name='Fika Server'; Source='project-fika/Fika-Server-CSharp'; Version='3.0.0' },
-@{ Scope='headless'; Provider='github'; Name='Fika Headless'; Source='project-fika/Fika-Headless'; Version='2.0.0' }
+@{ Scope='headless'; Provider='github'; Name='Fika Headless'; Source='project-fika/Fika-Headless'; Version='2.0.0' },
+@{ Scope='both'; Provider='forge'; Name='Gravity'; Source='https://sp-mod.com/mod/3360/gravity'; Version='2.0.6' }

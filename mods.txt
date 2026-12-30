@@ -1,4 +1,9 @@
+# no-headless: Fast Sell In Flea
+# no-headless: Seasons Restored
 # no-headless: MoreCheckmarks
+# no-headless: Player Encumbrance Bar
+# no-headless: Modding Stats Helper
+# no-headless: Better Ammo Loading List
 @{ Scope='client'; Provider='forge'; Name='BigBrain'; Source='https://sp-mod.com/mod/902/bigbrain'; Version='2.0.0' },
 @{ Scope='client'; Provider='forge'; Name='Fast Sell In Flea'; Source='https://sp-mod.com/mod/2207/fast-sell-in-flea'; Version='1.4.0' },
 @{ Scope='server'; Provider='forge'; Name='APBS'; Source='https://sp-mod.com/mod/1594/apbs-acids-progressive-bot-system'; Version='3.0.0' },

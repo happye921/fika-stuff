@@ -10,7 +10,6 @@
 @{ Scope='both'; Provider='forge'; Name='UI Fixes'; Source='https://sp-mod.com/mod/1342/ui-fixes'; Version='7.0.2' },
 @{ Scope='both'; Provider='forge'; Name='MoreCheckmarks'; Source='https://sp-mod.com/mod/861/morecheckmarks'; Version='4.1.1' },
 @{ Scope='client'; Provider='forge'; Name='Player Encumbrance Bar'; Source='https://sp-mod.com/mod/1374/player-encumbrance-bar'; Version='1.4.0' },
-@{ Scope='client'; Provider='forge'; Name='Camo and Stickers'; Source='https://sp-mod.com/mod/2658/camo-and-stickers'; Version='1.22.0+preview.8.0.1' },
 @{ Scope='client'; Provider='forge'; Name='Modding Stats Helper'; Source='https://sp-mod.com/mod/1300/modding-stats-helper-by-wara'; Version='2.0.0' },
 @{ Scope='server'; Provider='forge'; Name='Lacy PvE Tweaks'; Source='https://sp-mod.com/mod/2395/lacys-pve-tweaks'; Version='1.4.2' },
 @{ Scope='client'; Provider='forge'; Name='Better Ammo Loading List'; Source='https://sp-mod.com/mod/2221/ball-better-ammo-loading-list'; Version='1.2.0' },

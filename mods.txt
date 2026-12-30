@@ -15,4 +15,5 @@
 @{ Scope='server'; Provider='forge'; Name='Lacy PvE Tweaks'; Source='https://sp-mod.com/mod/2395/lacys-pve-tweaks'; Version='1.4.2' },
 @{ Scope='client'; Provider='forge'; Name='Better Ammo Loading List'; Source='https://sp-mod.com/mod/2221/ball-better-ammo-loading-list'; Version='1.2.0' },
 @{ Scope='both'; Provider='forge'; Name='BackpackGunSlot'; Source='https://sp-mod.com/mod/3141/backpackgunslot'; Version='2.0.3' },
-@{ Scope='client'; Provider='forge'; Name='Smooth Talker'; Source='https://sp-mod.com/mod/2635/smooth-talker'; Version='2.0.1' }
+@{ Scope='client'; Provider='forge'; Name='Smooth Talker'; Source='https://sp-mod.com/mod/2635/smooth-talker'; Version='2.0.1' },
+@{ Scope='both'; Provider='forge'; Name='Gravity'; Source='https://sp-mod.com/mod/3360/gravity'; Version='2.0.7' }

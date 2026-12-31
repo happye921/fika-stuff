@@ -10,7 +10,7 @@
 @{ Scope='client'; Provider='github'; Name='Fika Core'; Source='project-fika/Fika-Plugin'; Version='3.0.0' },
 @{ Scope='server'; Provider='github'; Name='Fika Server'; Source='project-fika/Fika-Server-CSharp'; Version='3.0.0' },
 @{ Scope='headless'; Provider='github'; Name='Fika Headless'; Source='project-fika/Fika-Headless'; Version='2.0.0' },
-@{ Scope='both'; Provider='github'; Name='SAIN'; Source='happye921/SAIN'; Version='5.0-rc5' },
+@{ Scope='both'; Provider='github'; Name='SAIN'; Source='happye921/SAIN'; Version='5.0.0-rc5' },
 @{ Scope='both'; Provider='forge'; Name='Seasons Restored'; Source='https://sp-mod.com/mod/3669/seasons-restored'; Version='1.0.3' },
 @{ Scope='both'; Provider='forge'; Name='UI Fixes'; Source='https://sp-mod.com/mod/1342/ui-fixes'; Version='7.0.2' },
 @{ Scope='both'; Provider='forge'; Name='MoreCheckmarks'; Source='https://sp-mod.com/mod/861/morecheckmarks'; Version='4.1.1' },
